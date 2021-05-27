@@ -32,7 +32,7 @@ Este visitor pode ser usado da seguinte forma
 ```Kotlin
 val jName = Json("Peter Parker") // Instanciar o modelo Json
 val visitor = Search("Parker") // Instanciar o visitor Search
-jName.json.accept(visitor) // Serializar o modelo Json para texto
+jName.json.accept(visitor) // Porcurar no modelo Json o texto definido no visitor
 ```
 ### Criar outras funcionalidades
 Para extender outras funcionalidade do visitor, criar uma classe que extenda a interface ```Visitor```.
